@@ -1,0 +1,7 @@
+{
+  "_readme": "The update manifest. Rack fetches THIS FILE once a day and compares locally. Edit it in the same commit that publishes a build, or testers never learn the build exists. `url` must be an https link on a github.com host — anything else is ignored by design, because whoever can edit this file otherwise gets to put an arbitrary link in front of every tester in the app's own voice. `notes` is one short line, rendered as text and never as markup. Set `important` only when a build fixes something worth stopping for; it stops meaning anything if every release sets it.",
+  "version": "0.16.1",
+  "url": "https://github.com/ryankev/Rack-releases/releases/latest",
+  "notes": "Skill matching rewritten, faster feed, resume upload fixes, update check.",
+  "important": false
+}
