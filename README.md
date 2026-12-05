@@ -1,20 +1,26 @@
 # Rack — releases
 
+### ▶ Try Rack in your browser: **https://ryankev.github.io/rackapp/**
+
+No account, no download. Your profile and resume stay in your browser.
+
+---
+
 This repository exists to hand out **builds and a version manifest**, and
 nothing else. The source lives in a private repository.
 
-## For testers
+## Mac app
 
 Download the newest `.dmg` from [Releases](../../releases), drag Rack into
 Applications, then open **System Settings → Privacy & Security → Open Anyway**
 the first time. Rack is ad-hoc signed but not notarised, so macOS will stop it
 once; that is expected and the detour only happens on the first launch.
 
-**You need an invite code.** Rack does not open without one. If you do not have
-a code, this build is not usable — that is deliberate, not a fault.
+No invite code is needed. Anyone can download and use it.
 
-Your existing code keeps working across updates. Redemption is stored on your
-own Mac, not in the app, so a new build never asks you for it again.
+## Problems or questions
+
+[Open an issue](../../issues). Please don't attach your resume.
 
 ## What `latest.json` is
 
