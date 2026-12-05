@@ -1,7 +1,7 @@
 {
   "_readme": "The update manifest, AUTHORITATIVE COPY. The app does not read this file — it reads the copy published to the public ryankev/Rack-releases repo, because this repository is private and raw.githubusercontent.com will not serve it. This copy exists so tests/update.test.js can assert it names the version this build actually is, which is what catches shipping a build and forgetting the manifest. Edit it here in the same commit that ships a build, then publish it with tools/publish-release.sh. `url` must be an https link on a github.com host; anything else is ignored by design, because whoever edits this file otherwise gets to put an arbitrary link in front of every tester in the app's own voice. `notes` is one short line shown beside the version, rendered as text and never as markup. Set `important` to true only when a build fixes something a tester would want to stop and take — it is the difference between a quiet line and a banner, and it stops meaning anything if every release sets it.",
-  "version": "0.20.1",
+  "version": "0.24.0",
   "url": "https://github.com/ryankev/Rack-releases/releases/latest",
-  "notes": "Dead links removed from the bundled roles, and the card now uses a large screen.",
+  "notes": "No invite code needed any more. Your account and resume still never leave your Mac.",
   "important": false
 }
